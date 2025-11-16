@@ -1,0 +1,34 @@
+// plugins/vuetify.ts
+import { createVuetify } from "vuetify";
+import * as components from "vuetify/components";
+import * as directives from "vuetify/directives";
+import { aliases, mdi } from "vuetify/iconsets/mdi";
+import "vuetify/styles";
+
+export default defineNuxtPlugin((nuxtApp) => {
+  const vuetify = createVuetify({
+    components,
+    directives,
+    icons: {
+      defaultSet: "mdi",
+      aliases,
+      sets: { mdi },
+    },
+    defaults: {
+      global: {
+        ripple: false,
+      },
+    },
+    display: {
+      mobileBreakpoint: "sm", // tùy chọn
+      thresholds: {
+        xs: 0,
+        sm: 600,
+        md: 960,
+        lg: 1280,
+      },
+    },
+  });
+
+  nuxtApp.vueApp.use(vuetify);
+});

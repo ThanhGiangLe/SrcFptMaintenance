@@ -1,0 +1,6 @@
+#root {
+  height: 100vh;
+  background-color: #d7d8d9;
+  overflow: hidden;
+  display: flex;
+}

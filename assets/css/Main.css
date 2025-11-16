@@ -1,0 +1,63 @@
+.hover-btn {
+  transition: all 0.5s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  transition: margin 0.5s ease;
+}
+
+.btn-label {
+  opacity: 0;
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: all 0.5s ease;
+}
+
+.hover-btn:hover {
+  background-color: #1867c0;
+  color: white !important;
+}
+
+.hover-btn:hover .btn-label {
+  opacity: 1;
+  max-width: 200px;
+  margin-left: 8px;
+}
+
+.main-infomation {
+  max-height: calc(100vh - 124px) !important;
+  overflow-y: auto !important;
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+}
+
+.main-infomation::-webkit-scrollbar {
+  display: none;
+}
+
+.table-fixed-rows {
+  max-height: 340px;
+  min-height: 340px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+}
+.custom-header-data-table .v-data-table-footer__items-per-page {
+  display: none;
+}
+.custom-header-data-table th {
+  background-color: #ede9e9 !important;
+}
+.custom-header-data-table th {
+  font-size: 16px;
+  font-weight: bold !important;
+  color: black !important;
+}
+
+.delete_combobox_detail_text_field .v-input__details {
+  display: none !important;
+}

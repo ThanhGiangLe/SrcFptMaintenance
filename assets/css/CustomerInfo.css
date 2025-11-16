@@ -1,0 +1,57 @@
+.icon_reload,
+.icon_chevron-down {
+  padding: 1px 6px;
+  background-color: #dedcdc;
+  border-radius: 6px;
+}
+.icon_reload i {
+  line-height: 34px;
+}
+.icon_chevron-down i {
+  line-height: 34px;
+}
+
+.v-card-actions {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.action-item {
+  overflow: hidden;
+  background-color: #a6d2ff;
+  border-radius: 6px;
+}
+
+.action-btn {
+  transition: all 0.5s ease;
+  display: flex !important;
+  align-items: center !important;
+  padding: 2px 8px !important;
+}
+
+.action-text {
+  opacity: 0;
+  visibility: hidden;
+  max-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.action-btn:hover .action-text {
+  opacity: 1;
+  visibility: visible;
+  max-width: 200px;
+}
+
+.ballot-item {
+  border: 1px solid green !important;
+  border-top: 4px solid green !important;
+}
+
+.list-ballot-card-text {
+  overflow-y: auto;
+}
+.list-ballot-card-text::-webkit-scrollbar {
+  display: none;
+}

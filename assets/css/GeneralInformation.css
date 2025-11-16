@@ -1,0 +1,23 @@
+.delete_input_detail_text_field .v-input__details {
+  display: none !important;
+}
+
+.delete_input_detail_text_field {
+  height: 42px !important;
+}
+
+.genaral_info_note-three {
+  max-width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.genaral_info_note-two {
+  max-width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}

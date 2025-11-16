@@ -1,0 +1,56 @@
+.initstatus_detail {
+  max-height: 220px;
+  overflow-y: auto;
+}
+.initstatus_detail::-webkit-scrollbar {
+  display: none;
+}
+
+.user_debt_equipment_table {
+  background: rgba(41, 41, 41, 0.25);
+  max-height: 450px;
+  overflow-y: auto;
+}
+.user_debt_equipment_table::-webkit-scrollbar {
+  display: none;
+}
+.user_debt_equipment_table .v-data-table .v-table__wrapper .v-data-table__tr {
+  --v-table-header-height: 40px;
+  --v-table-row-height: 32px;
+}
+/* .user_debt_equipment_table .v-table .v-table__wrapper .v-data-table__th:nth-child(1) { */
+/* display: none; */
+/* } */
+.user_debt_equipment_table
+  .v-table--density-default
+  > .v-table__wrapper
+  > table
+  > tbody
+  > tr
+  > td {
+  text-align: center;
+}
+.user_debt_equipment_table
+  .v-table--density-default
+  > .v-table__wrapper
+  > table
+  > tbody
+  > tr
+  > td:nth-child(1) {
+  text-align: start;
+}
+.user_debt_equipment_table
+  .v-data-table-footer
+  .v-data-table-footer__items-per-page {
+  display: none;
+}
+
+.user_debt_equipment_table .v-table__wrapper tr th {
+  background-color: rgba(99, 142, 131, 0.5) !important;
+}
+.user_debt_equipment_table .v-table__wrapper tr td {
+  background-color: #eeeeee !important;
+}
+.user_debt_equipment_table .v-table__wrapper {
+  border-radius: 8px !important ;
+}
